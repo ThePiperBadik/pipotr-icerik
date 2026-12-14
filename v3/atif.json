@@ -13,11 +13,11 @@
   "not": "Sahip kararı 72 (21 Ekim 2026). Diğer dillerdeki karşılık sitenin/uygulamanın arayüz metnidir."
  },
  "sayilar": {
-  "madde": 1236,
-  "yazar": 1236,
+  "madde": 1237,
+  "yazar": 1237,
   "pipedia": 1181,
   "lisans": 1181,
-  "kaynakSatiri": 4783,
+  "kaynakSatiri": 4785,
   "kaynakUrl": 15,
   "gozdenGecirenBos": [
    "bugunun-pipo-tutunu-piyasasi",
@@ -18012,6 +18012,29 @@
      "ad": "Heiner Nonnenbroich",
      "url": "https://pipedia.org/wiki/Heiner_Nonnenbroich",
      "dogrulanmadi": true
+    }
+   ]
+  },
+  "heinz-mohr": {
+   "yazar": "ISPE Editörlüğü",
+   "guncelleme": {
+    "tr": "2026-12-14",
+    "en": "2026-12-14",
+    "de": "2026-12-14",
+    "fr": "2026-12-14",
+    "es": "2026-12-14",
+    "nl": "2026-12-14",
+    "sv": "2026-12-14",
+    "da": "2026-12-14",
+    "ja": "2026-12-14",
+    "zh": "2026-12-14"
+   },
+   "kaynak": [
+    {
+     "metin": "Mohrfreehandpipes — ustanın kendi internet sitesi, mohrfreehandpipes.com: Über Mich / About Me ve koleksiyon sayfaları (Olivenholz, Briar Limited, Mohr Art, Custom Made); 14 Aralık 2026'da okundu"
+    },
+    {
+     "metin": "Heinz Mohr — ISPE Editörlüğü'ne yazılı başvurusu (Aralık 2026)"
     }
    ]
   },
